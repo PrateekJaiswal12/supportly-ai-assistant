@@ -1,8 +1,14 @@
 import Image from "next/image";
+import { ModeToggle } from "@/components/ui/mode-toggle";
+import { LogoutButton } from "@/components/ui/logout-button";
 
 export default function Home() {
   return (
     <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
+      <div className="absolute right-4 top-4 flex items-center gap-2">
+        <ModeToggle />
+        <LogoutButton />
+      </div>
       <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
         <Image
           className="dark:invert h-5 w-[100px]"
