@@ -15,17 +15,17 @@ export async function getCurrentUser() {
     return session?.user || null;
 } 
 
-// export async function getCurrentUserWithRole() {
-//     const session = await auth.api.getSession({
-//         headers: await headers(),
-//     });
+export async function getCurrentUserWithRole() {
+    const session = await auth.api.getSession({
+        headers: await headers(),
+    });
 
-//     if(!session?.user) {
-//         return null;
-//     }
+    if(!session?.user) {
+        return null;
+    }
 
-//     return session.user;
-// }
+    return session.user;
+}
 
 export async function requireAuth() {
     const session = await auth.api.getSession({
